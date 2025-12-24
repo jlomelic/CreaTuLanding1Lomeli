@@ -1,0 +1,25 @@
+body { background: #0b0b10; color: white; }
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px 18px;
+  border-bottom:1px solid rgba(255,255,255,.15);
+}
+
+.navbar__links{ display:flex; gap:14px; }
+.navbar__links a{ color:white; text-decoration:none; opacity:.9; }
+.navbar__links a:hover{ opacity:1; }
+
+.cart{ display:flex; align-items:center; gap:8px; }
+.cart__badge{
+  background:red;
+  color:white;
+  border-radius:999px;
+  padding:2px 8px;
+  font-size:12px;
+  font-weight:700;
+}
+
+.container{ padding:24px 18px; }
